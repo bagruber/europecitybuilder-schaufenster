@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#e4e7e2" />
+    <title>Figuren</title>
+    <style>
+      /* lauf.js haengt seine Knoepfe in #leiste; Namen und der Wechsel zur Tonfigur sind fuer die Werkstatt */
+      .name, #leiste > a { display: none; }
+      #leiste { display: flex; align-items: center; gap: 2px; }
+      #leiste span { color: var(--leise); font-weight: 500; padding: 0 8px 0 10px; white-space: nowrap; }
+      @media (max-width: 700px) { #leiste { flex-wrap: wrap; justify-content: center; } #leiste span { display: none; } }
+    </style>
+    <script type="module" crossorigin src="../assets/figuren-Dlaw2ktZ.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/figuren-3DHGLYTu.js">
+    <link rel="modulepreload" crossorigin href="../assets/OrbitControls-qyBZZiEG.js">
+    <link rel="stylesheet" crossorigin href="../assets/OrbitControls-DePFsVIq.css">
+  </head>
+  <body data-vorgabe="m=e1b-rig.glb*0.86,e2b-rig.glb*0.98,e3-rig.glb*1.08,e4b-rig.glb*0.97,e5-rig.glb*0.86,e6-rig.glb*0.94,e7-rig.glb*1.04&clips=walk,greet_02,bow&art=folge&arten=stehen,folge,walk,greet_02,bow,buecken">
+    <div class="laedt" aria-hidden="true"><span></span></div>
+    <nav class="leiste" aria-label="Bewegungen">
+      <div class="gruppe"><a href="../">Übersicht</a></div>
+      <div class="gruppe" id="leiste"></div>
+    </nav>
+  </body>
+</html>
